@@ -93,5 +93,7 @@ Juan Ortega: In this practice, I learned that the top-down model is an effective
 # References:
 
 Saavedra, J. C. (2017, June 18). [Infografía] Metodología Top-Down para el Diseño de Redes. Juancarlossaavedra.net; Juan Carlos Saavedra. https://juancarlossaavedra.net/2017/06/infografia-metodologia-top-down-para-el-diseno-de-redes/
+Asana. (2025, February 24). Top-down vs. bottom-up: diferencias y cuál es mejor para tu equipo [2025] •. Asana. https://asana.com/es/resources/top-down-approach
+
 
 
