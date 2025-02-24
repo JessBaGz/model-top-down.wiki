@@ -3,7 +3,7 @@
 ## Introduction:
 The top-down methodology involves starting with a global vision of what you want to achieve and then dividing that objective into smaller, more manageable components. This approach allows for better planning and organization from the beginning of the project.
 
-## Design Requirements:
+## 1. Design Requirements:
 
 * Define the strategic objectives that the network must support, such as market expansion, improvement in internal communication, etc. 
 * Evaluate how the network can contribute to achieving these goals and what critical services should be prioritized. 
@@ -79,3 +79,8 @@ Network Monitoring:
 Network Optimization: 
 * Continuously evaluate network performance and apply adjustments to improve efficiency and capacity. 
 * Plan updates and expansions based on the changing needs of the organization.
+
+# Conclutions:
+
+
+# References:
