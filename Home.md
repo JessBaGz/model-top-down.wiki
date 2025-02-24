@@ -15,7 +15,7 @@ Analyze Existing Network:
 *Review current network infrastructure to identify strengths, weaknesses and areas for improvement.
 * Document the configuration and status of all network components.
 
-Analyze Existing Traffic
+Analyze Existing Traffic:
 * Monitor network traffic to understand usage patterns, demand peaks and bottlenecks. 
 * Evaluate current performance to adequately plan future capacity.
 
