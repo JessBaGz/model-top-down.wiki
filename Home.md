@@ -50,7 +50,14 @@ Select Technologies and Devices for Business Networks:
 - Select network devices that meet the scalability and performance requirements of a company. 
 - Evaluate software-defined networking (SDN) and network functions virtualization (NFV) solutions.
 
-## 4. Proof of Concept:
+## 4. Test, Optimize and Document Design Test Network Design: 
+* Conduct pilot testing in a controlled environment to identify and correct issues before full implementation. 
+* Use simulation tools and stress tests. Optimize Network Design: 
+* Adjust parameters and optimize performance based on test results. 
+* Apply improvements for efficiency and responsiveness. 
+Design Documentary: 
+* Create detailed documentation including network diagrams, device configurations, and installation and operating procedures. 
+* Ensure all information is up to date and accessible to the IT team.
 
 
 ## 5. Implementation Plan:
