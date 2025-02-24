@@ -21,23 +21,23 @@ Analyze Existing Traffic:
 * Evaluate current performance to adequately plan future capacity.
 
 ## 2. Logical Design:
-* Design Network Topology: 
+Design Network Topology: 
 - Create a conceptual design that shows the overall layout of the network, including segments, subnetworks, and connections between them. 
 - Consider redundancy and high availability.
 
-* Design Addressing Models and Hostnames:
+Design Addressing Models and Hostnames:
 - Establish efficient and scalable IP addressing schemes. 
 - Define host naming conventions that are consistent and easy to manage. 
 
-* Select Protocols for Switching and Routing: 
+Select Protocols for Switching and Routing: 
 - Evaluate and choose appropriate protocols, such as OSPF, BGP, STP, etc., according to network requirements. 
 - Ensure interoperability and optimal performance. 
 
-* Develop Security Strategies: 
+Develop Security Strategies: 
 - Implement security measures, such as firewalls, VPNs, network segmentation and access policies. 
 - Plan detection and response to security incidents. 
 
-* Develop Network Administration Strategies: 
+Develop Network Administration Strategies: 
 - Establish monitoring and management systems, such as SNMP, Syslog, and configuration management tools. 
 - Define procedures for change management and problem resolution.
 
