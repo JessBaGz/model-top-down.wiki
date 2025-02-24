@@ -1,7 +1,7 @@
 # Top-Down Model
 
 ## Introduction:
-
+La metodología top-down implica iniciar con una visión global de lo que se quiere lograr y luego dividir ese objetivo en componentes más pequeños y manejables. Este enfoque permite una mejor planificación y organización desde el comienzo del proyecto.
 
 ## 1. Design Requirements:
 
