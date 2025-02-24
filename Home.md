@@ -86,7 +86,7 @@ Jesus Bautista: The top-down methodology for network design is a structured appr
 
 Erika Cotonieto: To apply it to networks, it would be first to analyze the specific requirements so that based on these, select the protocols and network topology to be used, then select the equipment to begin the documentation and implementation phases of the proposal to reach the execution, monitoring and optimization of the proposed network in a cycle that has no end.
 
-Alvaro Ojeda:
+Alvaro Ojeda: The Top-down methodology for network design is a systematic and structured approach that prioritizes business needs and user requirements before addressing technical aspects. This method focuses on understanding organizational goals, workflows, and critical applications and then designing a network that meets these requirements in an efficient and scalable manner.
 
 Juan Ortega: In this practice, I learned that the top-down model is an effective technique to process information more efficiently and effectively. Its advantages include improving accuracy, reducing processing time, and improving scalability. It is used in various applications such as pattern recognition, classification, and product recommendation.
 
