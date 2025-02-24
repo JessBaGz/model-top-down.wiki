@@ -9,11 +9,12 @@ The top-down methodology involves starting with a global vision of what you want
 
 Analyze Technical Goals: 
 * Identify specific technical requirements, such as bandwidth, latency, redundancy and scalability. 
-* Consider compatibility with current and future technologies. 
+* Consider compatibility with current and future technologies.
+
 Analyze Existing Network:
 *Review current network infrastructure to identify strengths, weaknesses and areas for improvement.
 * Document the configuration and status of all network components. 
-Analyze Existing Traffic: 
+Analyze Existing Traffic:
 * Monitor network traffic to understand usage patterns, demand peaks and bottlenecks. 
 * Evaluate current performance to adequately plan future capacity.
 
