@@ -80,7 +80,7 @@ Network Optimization:
 * Continuously evaluate network performance and apply adjustments to improve efficiency and capacity. 
 * Plan updates and expansions based on the changing needs of the organization.
 
-# Conclutions:
+# Conclusions:
 
 Jesus Bautista: The top-down methodology for network design is a structured approach that begins with high-level business objectives and progressively refines them into specific technical requirements. By following distinct phases, this methodology ensures that the network design aligns with strategic goals while facilitating detailed planning and efficient implementation.
 
