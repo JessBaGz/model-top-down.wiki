@@ -82,5 +82,17 @@ Network Optimization:
 
 # Conclutions:
 
+Jesus Bautista:
+
+Erika Cotonieto:
+
+Alvaro Ojeda:
+
+Juan Ortega:
+
 
 # References:
+
+Saavedra, J. C. (2017, June 18). [Infografía] Metodología Top-Down para el Diseño de Redes. Juancarlossaavedra.net; Juan Carlos Saavedra. https://juancarlossaavedra.net/2017/06/infografia-metodologia-top-down-para-el-diseno-de-redes/
+
+
